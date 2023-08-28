@@ -5,3 +5,5 @@ Change 2 - 14/08/2023: Not going to ask user whether they'd like to continue whe
 Change 3 - 15/08/2023: Allowing the user to go back to the difficulty screen if they want to change the difficulty BEFORE the game starts (eg: user presses the 'easy' difficulty button and then taken to a screen saying 'you've chosen the easy difficulty', then the user will have 3 buttons - 'continue', 'back', or 'menu').
 
 Change 4 - 29/08/2023: Added a section that just tells the user which difficulty they picked (eg: user picks easy difficulty, program will play a section that says "You have picked easy"). Allows users to go back to difficulty screen to choose another difficulty, allows users to go back to menu screen and if user presses 'continue', then they will move onto the game.
+
+Change 5 - 29/08/2023: Making the easy mode 4 letter words instead of 3, because 3 is too simple. Medium will be 5 letter words and hard will now be 6+ letters.
