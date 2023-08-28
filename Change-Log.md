@@ -7,3 +7,5 @@ Change 3 - 15/08/2023: Allowing the user to go back to the difficulty screen if 
 Change 4 - 29/08/2023: Added a section that just tells the user which difficulty they picked (eg: user picks easy difficulty, program will play a section that says "You have picked easy"). Allows users to go back to difficulty screen to choose another difficulty, allows users to go back to menu screen and if user presses 'continue', then they will move onto the game.
 
 Change 5 - 29/08/2023: Making the easy mode 4 letter words instead of 3, because 3 is too simple. Medium will be 5 letter words and hard will now be 6+ letters.
+
+Change 6 - 29/08/2023: Adding an "are you sure" button to the menu button once the game has started. If the user leaves mid game, their progress will not be saved, it will be discarded and they'll have to restart. Scores will only be saved once users have completed one whole game (of any difficulty)
