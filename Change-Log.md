@@ -9,3 +9,5 @@ Change 4 - 29/08/2023: Added a section that just tells the user which difficulty
 Change 5 - 29/08/2023: Making the easy mode 4 letter words instead of 3, because 3 is too simple. Medium will be 5 letter words and hard will now be 6+ letters.
 
 Change 6 - 29/08/2023: Adding an "are you sure" button to the menu button once the game has started. If the user leaves mid game, their progress will not be saved, it will be discarded and they'll have to restart. Scores will only be saved once users have completed one whole game (of any difficulty)
+
+Change 7 - 29/08/2023: Changing the way my game works to make it an actual spelling game rather than a riddle/word guessing game. Users will have to input the word into an entry widget rather than pressing a button.
