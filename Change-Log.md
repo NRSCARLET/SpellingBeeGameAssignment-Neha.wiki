@@ -13,3 +13,5 @@ Change 6 - 29/08/2023: Adding an "are you sure" button to the menu button once t
 Change 7 - 29/08/2023: Changing the way my game works to make it an actual spelling game rather than a riddle/word guessing game. Users will have to input the word into an entry widget rather than pressing a button.
 
 Change 8 (similar to change 6) - 26/09/2023: Allowing users to go back to menu during the game. Game progress will NOT be saved. Users will have the option to start from the beginning in any given difficulty OR to log out and quit the program entirely.
+
+Change 9 - 29/09/2023: Will NOT present users highest score, will only present the users most recent score at the end of each completed level.
