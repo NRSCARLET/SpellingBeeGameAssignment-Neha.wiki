@@ -15,3 +15,5 @@ Change 7 - 29/08/2023: Changing the way my game works to make it an actual spell
 Change 8 (similar to change 6) - 26/09/2023: Allowing users to go back to menu during the game. Game progress will NOT be saved. Users will have the option to start from the beginning in any given difficulty OR to log out and quit the program entirely.
 
 Change 9 - 29/09/2023: Will NOT present users highest score, will only present the users most recent score at the end of each completed level.
+
+"Change" 10 - 30/1002023: Maybe will swap my images for gifs if I can figure out how to insert gifs without issues such as error messages when closing windows and gifs speeding up whenever they replay.
