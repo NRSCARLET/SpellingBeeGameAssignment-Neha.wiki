@@ -16,4 +16,6 @@ Change 8 (similar to change 6) - 26/09/2023: Allowing users to go back to menu d
 
 Change 9 - 29/09/2023: Will NOT present users highest score, will only present the users most recent score at the end of each completed level.
 
-"Change" 10 - 30/1002023: Maybe will swap my images for gifs if I can figure out how to insert gifs without issues such as error messages when closing windows and gifs speeding up whenever they replay.
+"Change" 10 - 30/10/2023: Maybe will swap my images for gifs if I can figure out how to insert gifs without issues such as error messages when closing windows and gifs speeding up whenever they replay.
+
+"Change" 11 - 13/11/2023: Going to add a way to terminate the whole program any time the user goes back to the menu screen to reset all variables including the "playing_user" variable. Preferably a loading screen so the user isn't met with a blank page.
