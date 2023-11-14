@@ -1,23 +1,3 @@
-Menu Buttons
-
-Different difficulties
-
-Added a 'how to'/instructions
-
-Colours/aesthetics
-
-Something about cognitive load being low
-
-Easy/Linear program - easy for the user to understand whats going on
-
-Gifs/Images? Making the program more user friendly for the audience (primary school kids).
-
-Easy to understand language and instructions.
-
-Interactive
-
-Easy accessibility
-
 My program is a word unscrambling game, aimed towards kids 7-12 years old. The game teaches kids to expand their verbal and linguistic abilities as well as improve problem solving skills and improve memory. Throughout the process of making the game, I follow Jakob Nielsen's "10 general principals (heuristics) for interaction design".
 
 Usability Heuristic #1 is "visibility of system status". This means the user is aware of the current state of the program/system, which allows them to be informed about what the outcome(s) of their previous interactions were and help to determine their next steps (eg: having a "you are here" on a map to inform the user that that's where they currently are and where they can go from there). I achieved this in my program by clearly communicating in all of my windows what the user has to do (eg: when they're on the difficult window, it tells the user to pick which difficult they want to play the game in and after they choose a difficulty, the next window informs the user which difficulty they picked). I also added a scoring system, so everytime a user enters an answer, it tells the user what the answer was and tells them whether they were incorrect or correct. This scoring system reaches the end of the game to present the user with a final score so the user can work and improve their score to get perfect marks the next time they play. Another way I added this was through a warning when the user is trying to go back to the menu in the middle of a game. 
